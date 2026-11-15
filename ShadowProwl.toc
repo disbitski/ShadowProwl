@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: |cffc41e24Shadow|r|cff9fb4d8Prowl|r
+## Notes: Feral druid: Prowl swaps your main bar to a dedicated stealth page (default bar 3) and wraps it in a black, crimson-scarred shadow; black lion end caps whose eyes glow red while you prowl. Leaving stealth snaps straight back, even in combat. Type /sprowl.
+## Author: Dave
+## Version: 1.1.0
+## IconTexture: Interface\Icons\Ability_Ambush
+## SavedVariablesPerCharacter: ShadowProwlDB
+## X-Category: Action Bars
+
+Core.lua

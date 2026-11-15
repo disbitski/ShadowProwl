@@ -1,0 +1,11 @@
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+
+# Release zips built locally
+*.zip
